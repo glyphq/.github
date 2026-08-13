@@ -34,9 +34,9 @@ Glyph is an independent Qubic-focused organization. We build practical software 
 
 ```mermaid
 graph LR
-  App[Qubic dApp] --> Connect[@glyph-oss/connect]
-  Connect --> Relay[Glyph Relay]
-  Connect --> Wallet[Glyph Wallet]
+  App["Qubic dApp"] --> Connect["Connect SDK"]
+  Connect --> Relay["Glyph Relay"]
+  Connect --> Wallet["Glyph Wallet"]
   Wallet -->|signed result| Relay
   Relay --> Connect
   Connect --> App
